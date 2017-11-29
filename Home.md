@@ -8,9 +8,9 @@ Welcome to the GeocomClass_Leica wiki!
 
 **2.-** Compilar con catkin_make
 
-**3.-** Ejecutar source devel/setup.bash
+**3.-** Ejecutar *source devel/setup.bash*
 
-**4.-** Ejecutar el ejemplo con rosrun example_leica_geocom example_leica_geocom
+**4.-** Ejecutar el ejemplo con *rosrun example_leica_geocom example_leica_geocom*
 
 
 
