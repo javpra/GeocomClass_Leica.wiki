@@ -4,7 +4,7 @@ Welcome to the GeocomClass_Leica wiki!
 
 **Pasos a seguir para usar el ejemplo de la librería:**
 
-**1.** Descargar el repositorio en la carpeta src del workspace de ROS. Si no existe el workspace crear uno.
+1. Descargar el repositorio en la carpeta src del workspace de ROS. Si no existe el workspace crear uno.
 2. Compilar con catkin_make
 3. Ejecutar *source devel/setup.bash*
 4. Ejecutar el ejemplo con *rosrun example_leica_geocom example_leica_geocom*
