@@ -2,7 +2,7 @@ Welcome to the GeocomClass_Leica wiki!
 
 **DEPENDENCIAS NECESARIAS:** Qt Creator
 
-Pasos a seguir para usar el ejemplo de la librería:
+**Pasos a seguir para usar el ejemplo de la librería:**
 
 1.- Descargar el repositorio en la carpeta src del workspace de ROS. Si no existe el workspace crear uno.
 
