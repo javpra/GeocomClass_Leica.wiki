@@ -1,8 +1,6 @@
 Welcome to the GeocomClass_Leica wiki!
 
-DEPENDENCIAS NECESARIAS: Qt Creator
-
-
+**DEPENDENCIAS NECESARIAS:** Qt Creator
 
 Pasos a seguir para usar el ejemplo de la librería:
 
